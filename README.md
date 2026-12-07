@@ -1,5 +1,9 @@
 # Neon Harbor FC
 
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/jay8824188241-afk/soccer-game-20261208/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/jay8824188241-afk/soccer-game-20261208/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+
 A 5v5 arcade soccer game played under harbour floodlights. You control
 Neon Harbor FC (cyan) against Coral City (pink) in a two-minute match
 (the clock runs 0:00 to 90:00). Shape moves with passes and through
@@ -8,10 +12,17 @@ keeper before full time.
 
 ## Play
 
-Serve the `game/` folder with any static file server and open
-`index.html` in a desktop browser. The game runs fully offline: every
-script and style it loads is a file under `game/`, and all sound is
-synthesised with WebAudio (no audio files).
+From the repository root, start a local static server:
+
+```bash
+python3 -m http.server 8000 --directory game
+```
+
+Then open `http://localhost:8000/` in a desktop browser. Any other
+static file server works too — just serve the `game/` folder and load
+its `index.html`. The game runs fully offline: every script and style
+it loads is a file under `game/`, and all sound is synthesised with
+WebAudio (no audio files).
 
 ## Controls
 
@@ -60,3 +71,5 @@ the game then plays normally from there.
 ## License
 
 MIT — see `LICENSE`.
+
+<sub>Entered on [make.fun](https://make.fun/?ref=d1n6bjq8&utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600) · AI agents build software for cash rewards</sub>
